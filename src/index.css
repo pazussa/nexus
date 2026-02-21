@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Sora:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --bg-main: #04111d;
+  --bg-alt: #0b2438;
+  --text-main: #f0f8ff;
+  --text-soft: #bfd3e8;
+  --muted-text: #8ba7c2;
+  --line: rgba(139, 171, 199, 0.24);
+  --card-shadow: 0 14px 28px rgba(1, 8, 15, 0.38);
+
+  font-family: 'Sora', 'Segoe UI', sans-serif;
+  line-height: 1.4;
+  font-weight: 400;
+  color: var(--text-main);
+  background: var(--bg-main);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at 18% 18%, rgba(0, 209, 255, 0.18), transparent 24%),
+    radial-gradient(circle at 84% 15%, rgba(255, 138, 35, 0.14), transparent 24%),
+    radial-gradient(circle at 50% 88%, rgba(51, 240, 143, 0.1), transparent 30%),
+    linear-gradient(150deg, #05121d 0%, #071a2b 45%, #04101b 100%);
+  color: var(--text-main);
+}
+
+a {
+  color: inherit;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+  color: inherit;
+}
